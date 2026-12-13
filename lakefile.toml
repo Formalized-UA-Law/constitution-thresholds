@@ -1,0 +1,6 @@
+name = "constitutionThresholds"
+version = "0.1.0"
+defaultTargets = ["ConstitutionThresholds"]
+
+[[lean_lib]]
+name = "ConstitutionThresholds"

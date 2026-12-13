@@ -1,0 +1,718 @@
+{
+  "corpusCommit": "736055ecb1cecf8a1a739a04ae59545ebcbd44fd",
+  "skeletonCommit": "19efb0127dc0829e390e164e9a661e62ed630a57",
+  "nreg": "254к/96-вр",
+  "editionDate": "2020-01-01",
+  "sourceSha256": "dbeedc9812ea21789bd78ed057f84f037d17b6ba54e1402d2f3421813cb98d0c",
+  "textSha256": "10fc28a51e91eb97458b1b5b0beb1b020c8e7b01d1c5aec78f9bffb9aad2da47",
+  "articleCount": 166,
+  "struckNotes": [],
+  "references": [
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4239,
+      "kind": "article",
+      "named": 240000,
+      "namedHigh": 240000,
+      "state": "inForce",
+      "anchorLine": 379,
+      "anchorAt": 240000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4242,
+      "kind": "bareArticle",
+      "named": 250000,
+      "namedHigh": 250000,
+      "state": "inForce",
+      "anchorLine": 393,
+      "anchorAt": 250000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4247,
+      "kind": "bareArticle",
+      "named": 270000,
+      "namedHigh": 270000,
+      "state": "inForce",
+      "anchorLine": 412,
+      "anchorAt": 270000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4250,
+      "kind": "bareArticle",
+      "named": 280000,
+      "namedHigh": 280000,
+      "state": "inForce",
+      "anchorLine": 423,
+      "anchorAt": 280000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4253,
+      "kind": "bareArticle",
+      "named": 290000,
+      "namedHigh": 290000,
+      "state": "inForce",
+      "anchorLine": 434,
+      "anchorAt": 290000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4291,
+      "kind": "bareArticle",
+      "named": 400000,
+      "namedHigh": 400000,
+      "state": "inForce",
+      "anchorLine": 585,
+      "anchorAt": 400000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4320,
+      "kind": "bareArticle",
+      "named": 470000,
+      "namedHigh": 470000,
+      "state": "inForce",
+      "anchorLine": 686,
+      "anchorAt": 470000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4331,
+      "kind": "bareArticle",
+      "named": 510000,
+      "namedHigh": 510000,
+      "state": "inForce",
+      "anchorLine": 727,
+      "anchorAt": 510000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4334,
+      "kind": "bareArticle",
+      "named": 520000,
+      "namedHigh": 520000,
+      "state": "inForce",
+      "anchorLine": 738,
+      "anchorAt": 520000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4348,
+      "kind": "bareArticle",
+      "named": 550000,
+      "namedHigh": 550000,
+      "state": "inForce",
+      "anchorLine": 786,
+      "anchorAt": 550000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4355,
+      "kind": "bareArticle",
+      "named": 560000,
+      "namedHigh": 560000,
+      "state": "inForce",
+      "anchorLine": 818,
+      "anchorAt": 560000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4356,
+      "kind": "bareArticle",
+      "named": 570000,
+      "namedHigh": 570000,
+      "state": "inForce",
+      "anchorLine": 823,
+      "anchorAt": 570000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4359,
+      "kind": "bareArticle",
+      "named": 580000,
+      "namedHigh": 580000,
+      "state": "inForce",
+      "anchorLine": 834,
+      "anchorAt": 580000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4363,
+      "kind": "bareArticle",
+      "named": 590000,
+      "namedHigh": 590000,
+      "state": "inForce",
+      "anchorLine": 848,
+      "anchorAt": 590000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4369,
+      "kind": "bareArticle",
+      "named": 600000,
+      "namedHigh": 600000,
+      "state": "inForce",
+      "anchorLine": 865,
+      "anchorAt": 600000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4371,
+      "kind": "bareArticle",
+      "named": 610000,
+      "namedHigh": 610000,
+      "state": "inForce",
+      "anchorLine": 873,
+      "anchorAt": 610000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4373,
+      "kind": "bareArticle",
+      "named": 620000,
+      "namedHigh": 620000,
+      "state": "inForce",
+      "anchorLine": 881,
+      "anchorAt": 620000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 914,
+      "from": 640000,
+      "anchor": 4378,
+      "kind": "bareArticle",
+      "named": 630000,
+      "namedHigh": 630000,
+      "state": "inForce",
+      "anchorLine": 898,
+      "anchorAt": 630000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 1237,
+      "from": 850000,
+      "anchor": 4680,
+      "kind": "article",
+      "named": 1110000,
+      "namedHigh": 1110000,
+      "state": "inForce",
+      "anchorLine": 1961,
+      "anchorAt": 1110000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 1770,
+      "from": 1060000,
+      "anchor": 4934,
+      "kind": "article",
+      "named": 1560000,
+      "namedHigh": 1560000,
+      "state": "inForce",
+      "anchorLine": 3032,
+      "anchorAt": 1560000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3061,
+      "from": 1590000,
+      "anchor": 4936,
+      "kind": "article",
+      "named": 1570000,
+      "namedHigh": 1570000,
+      "state": "inForce",
+      "anchorLine": 3040,
+      "anchorAt": 1570000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3061,
+      "from": 1590000,
+      "anchor": 4938,
+      "kind": "bareArticle",
+      "named": 1580000,
+      "namedHigh": 1580000,
+      "state": "inForce",
+      "anchorLine": 3048,
+      "anchorAt": 1580000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3101,
+      "from": 0,
+      "anchor": 4572,
+      "kind": "article",
+      "named": 930000,
+      "namedHigh": 930000,
+      "state": "inForce",
+      "anchorLine": 1558,
+      "anchorAt": 930000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3113,
+      "from": 0,
+      "anchor": 4722,
+      "kind": "article",
+      "named": 1180000,
+      "namedHigh": 1180000,
+      "state": "inForce",
+      "anchorLine": 2123,
+      "anchorAt": 1180000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3131,
+      "from": 0,
+      "anchor": 4722,
+      "kind": "article",
+      "named": 1180000,
+      "namedHigh": 1180000,
+      "state": "inForce",
+      "anchorLine": 2123,
+      "anchorAt": 1180000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3134,
+      "from": 0,
+      "anchor": 4597,
+      "kind": "article",
+      "named": 990000,
+      "namedHigh": 990000,
+      "state": "inForce",
+      "anchorLine": 1648,
+      "anchorAt": 990000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 1,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3137,
+      "from": 0,
+      "anchor": 4768,
+      "kind": "article",
+      "named": 1250000,
+      "namedHigh": 1250000,
+      "state": "inForce",
+      "anchorLine": 2234,
+      "anchorAt": 1250000,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    },
+    {
+      "line": 3188,
+      "from": 0,
+      "anchor": 5277,
+      "kind": "article",
+      "named": 1490100,
+      "namedHigh": 1490100,
+      "state": "inForce",
+      "anchorLine": 2874,
+      "anchorAt": 1490100,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 1,
+      "partsNumbered": false
+    },
+    {
+      "line": 3197,
+      "from": 0,
+      "anchor": 5262,
+      "kind": "part",
+      "named": 0,
+      "namedHigh": 0,
+      "state": "none",
+      "anchorLine": 2499,
+      "anchorAt": 1310100,
+      "anchorKind": "body",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 1,
+      "partsNumbered": false
+    },
+    {
+      "line": 3197,
+      "from": 0,
+      "anchor": 5268,
+      "kind": "article",
+      "named": 1310200,
+      "namedHigh": 1310200,
+      "state": "inForce",
+      "anchorLine": 2517,
+      "anchorAt": 1310200,
+      "anchorKind": "heading",
+      "anchorStruck": 0,
+      "partNamed": 0,
+      "partAt": 0,
+      "partsNumbered": false
+    }
+  ],
+  "selfReferences": [],
+  "duplicatePoints": [],
+  "pins": [
+    {
+      "line": 1010,
+      "name": "composition",
+      "words": [
+        "чотириста п'ятдесят"
+      ],
+      "values": [
+        450
+      ]
+    },
+    {
+      "line": 1137,
+      "name": "competentShare",
+      "words": [
+        "двох третин"
+      ],
+      "values": [
+        2,
+        3
+      ]
+    },
+    {
+      "line": 1444,
+      "name": "generalRule",
+      "words": [
+        "більшістю"
+      ],
+      "values": [
+        1,
+        2
+      ]
+    },
+    {
+      "line": 1327,
+      "name": "crimeaConstitutionPoint",
+      "words": [
+        "37"
+      ],
+      "values": [
+        37
+      ]
+    },
+    {
+      "line": 2572,
+      "name": "crimeaConstitutionShare",
+      "words": [
+        "половиною"
+      ],
+      "values": [
+        1,
+        2
+      ]
+    },
+    {
+      "line": 1969,
+      "name": "impeachmentStart",
+      "words": [
+        "більшістю"
+      ],
+      "values": [
+        1,
+        2
+      ]
+    },
+    {
+      "line": 1978,
+      "name": "impeachmentCharge",
+      "words": [
+        "двома третинами"
+      ],
+      "values": [
+        2,
+        3
+      ]
+    },
+    {
+      "line": 1981,
+      "name": "impeachmentRemoval",
+      "words": [
+        "трьома четвертими"
+      ],
+      "values": [
+        3,
+        4
+      ]
+    },
+    {
+      "line": 3021,
+      "name": "amendmentInitiative",
+      "words": [
+        "третиною"
+      ],
+      "values": [
+        1,
+        3
+      ]
+    },
+    {
+      "line": 3034,
+      "name": "protectedInitiative",
+      "words": [
+        "двома третинами"
+      ],
+      "values": [
+        2,
+        3
+      ]
+    },
+    {
+      "line": 2460,
+      "name": "councilMembers",
+      "words": [
+        "двадцяти одного",
+        "десятьох",
+        "двох",
+        "двох",
+        "двох",
+        "двох",
+        "двох"
+      ],
+      "values": [
+        21,
+        10,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "line": 2466,
+      "name": "councilByOffice",
+      "words": [
+        "голова верховного суду"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 2816,
+      "name": "courtJudges",
+      "words": [
+        "вісімнадцять"
+      ],
+      "values": [
+        18
+      ]
+    },
+    {
+      "line": 2819,
+      "name": "courtAppointed",
+      "words": [
+        "президент україни верховна рада україни та з'їзд суддів україни",
+        "шість"
+      ],
+      "values": [
+        3,
+        6
+      ]
+    },
+    {
+      "line": 981,
+      "name": "referendum",
+      "words": [
+        "трьох мільйонів",
+        "двох третинах",
+        "сто тисяч"
+      ],
+      "values": [
+        3000000,
+        2,
+        3,
+        100000
+      ]
+    },
+    {
+      "line": 2553,
+      "name": "oblasts",
+      "words": [
+        "вінницька волинська дніпропетровська донецька житомирська закарпатська запорізька івано франківська київська кіровоградська луганська львівська миколаївська одеська полтавська рівненська сумська тернопільська харківська херсонська хмельницька черкаська чернівецька чернігівська"
+      ],
+      "values": [
+        24
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "name": "threeQuarters",
+      "lines": [
+        1981
+      ]
+    },
+    {
+      "name": "halfOrMore",
+      "lines": [
+        2572
+      ]
+    }
+  ],
+  "blocks": [],
+  "counts": {
+    "reference": 30,
+    "selfReference": 0,
+    "pin": 16
+  },
+  "tallies": {
+    "byKind": {
+      "article": 11,
+      "bareArticle": 18,
+      "part": 1
+    },
+    "notInForce": [],
+    "anchorMissing": [],
+    "anchorElsewhere": [],
+    "partElsewhere": [],
+    "selfChecked": 0,
+    "selfMissing": [],
+    "duplicatePoints": []
+  },
+  "partElsewhereCounted": []
+}
