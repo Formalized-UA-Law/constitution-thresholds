@@ -740,6 +740,27 @@
       "values": [
         5
       ]
+    },
+    {
+      "line": 1401,
+      "name": "inquiryCommissionShare",
+      "words": [
+        "одна третина"
+      ],
+      "values": [
+        1,
+        3
+      ]
+    },
+    {
+      "line": 1972,
+      "name": "impeachmentCommission",
+      "words": [
+        "спеціальну тимчасову слідчу комісію"
+      ],
+      "values": [
+        111
+      ]
     }
   ],
   "guards": [
@@ -760,7 +781,7 @@
   "counts": {
     "reference": 30,
     "selfReference": 0,
-    "pin": 22
+    "pin": 24
   },
   "tallies": {
     "byKind": {

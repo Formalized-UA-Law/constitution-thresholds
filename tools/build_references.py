@@ -94,6 +94,8 @@ PINS = [
     (1030, "radaElectionYear", r"^чергові вибори до верховної ради україни відбуваються в останню неділю жовтня (\S+) року повноважень верховної ради україни$", ("п'ятого",), (5,)),
     (1688, "presidentTermYears", r"шляхом таємного голосування строком на (\S+) років$", ("п'ять",), (5,)),
     (1706, "presidentElectionYear", r"^чергові вибори президента україни проводяться в останню неділю березня (\S+) року повноважень президента україни", ("п'ятого",), (5,)),
+    (1401, "inquiryCommissionShare", r"утворює тимчасові слідчі комісії якщо за це проголосувала не менш як (одна третина) від конституційного складу верховної ради україни$", ("одна третина",), (1, 3)),
+    (1972, "impeachmentCommission", r"^для проведення розслідування верховна рада україни створює (спеціальну тимчасову слідчу комісію) до складу якої включаються спеціальний прокурор і спеціальні слідчі$", ("спеціальну тимчасову слідчу комісію",), (111,)),
 ]
 # (name, wording on the softened line, the lines that must have it and no other)
 GUARDS = [
@@ -101,7 +103,7 @@ GUARDS = [
     ("halfOrMore", r"не менш як половиною", [2572]),
 ]
 
-EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 22}
+EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 24}
 EXPECTED_TALLIES = {'byKind': {'article': 11, 'bareArticle': 18, 'part': 1},
  'notInForce': [],
  'anchorMissing': [],
@@ -189,6 +191,12 @@ EXTRA_LEAN = [
     "theorem election_falls_before_the_term_ends :",
     "    radaElectionYear.all (fun y => radaTermYears.all (fun t => decide (y - 1 < t))) = true ∧",
     "      presidentElectionYear.all (fun y => presidentTermYears.all (fun t => decide (y - 1 < t))) = true := by",
+    "  decide",
+    "",
+    "/-- Article 89 forms a temporary inquiry commission by a third; article 111 names no share for",
+    "the special one, and the general rule of article 91 asks for a majority. The two differ by 76 votes. -/",
+    "theorem special_commission_has_no_share_of_its_own :",
+    "    impeachmentCommission = [111] ∧ atLeast 1 3 seats + 76 = majority seats := by",
     "  decide",
     "",
 ]

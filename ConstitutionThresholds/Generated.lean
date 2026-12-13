@@ -98,6 +98,10 @@ def radaElectionYear : List Nat := [5]
 def presidentTermYears : List Nat := [5]
 /-- Line 1706: п'ятого. -/
 def presidentElectionYear : List Nat := [5]
+/-- Line 1401: одна третина. -/
+def inquiryCommissionShare : List Nat := [1, 3]
+/-- Line 1972: спеціальну тимчасову слідчу комісію. -/
+def impeachmentCommission : List Nat := [111]
 
 theorem reference_count : references.length = 30 := rfl
 theorem self_reference_count : selfReferences.length = 0 := rfl
@@ -210,6 +214,12 @@ five full years have passed on the day of the election. -/
 theorem election_falls_before_the_term_ends :
     radaElectionYear.all (fun y => radaTermYears.all (fun t => decide (y - 1 < t))) = true ∧
       presidentElectionYear.all (fun y => presidentTermYears.all (fun t => decide (y - 1 < t))) = true := by
+  decide
+
+/-- Article 89 forms a temporary inquiry commission by a third; article 111 names no share for
+the special one, and the general rule of article 91 asks for a majority. The two differ by 76 votes. -/
+theorem special_commission_has_no_share_of_its_own :
+    impeachmentCommission = [111] ∧ atLeast 1 3 seats + 76 = majority seats := by
   decide
 
 end ConstitutionThresholds.Generated
