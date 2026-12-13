@@ -96,14 +96,24 @@ PINS = [
     (1706, "presidentElectionYear", r"^чергові вибори президента україни проводяться в останню неділю березня (\S+) року повноважень президента україни", ("п'ятого",), (5,)),
     (1401, "inquiryCommissionShare", r"утворює тимчасові слідчі комісії якщо за це проголосувала не менш як (одна третина) від конституційного складу верховної ради україни$", ("одна третина",), (1, 3)),
     (1972, "impeachmentCommission", r"^для проведення розслідування верховна рада україни створює (спеціальну тимчасову слідчу комісію) до складу якої включаються спеціальний прокурор і спеціальні слідчі$", ("спеціальну тимчасову слідчу комісію",), (111,)),
+    (1264, "bankHeadPoint", r"^(18) призначення на посаду та звільнення з посади голови національного банку україни за поданням президента україни$", ("18",), (18,)),
+    (1273, "electionCommissionPoint", r"^(21) призначення на посади та звільнення з посад членів центральної виборчої комісії за поданням президента україни$", ("21",), (21,)),
+    (1791, "ministersSubmission", r"^(10) вносить до верховної ради україни подання про (призначення) міністра оборони україни міністра закордонних справ україни$", ("10", "призначення"), (10,)),
+    (1815, "securityHeadSubmission", r"^(14) вносить до верховної ради україни подання про (призначення на посаду та звільнення з посади) голови служби безпеки україни$", ("14", "призначення на посаду та звільнення з посади"), (14,)),
+    (1845, "mobilisationPoint", r"^(20) приймає відповідно до закону рішення про загальну або часткову мобілізацію та введення воєнного стану", ("20",), (20,)),
+    (1848, "emergencyPoint", r"^(21) приймає у разі необхідності рішення про введення в україні або в окремих її місцевостях надзвичайного стану .* (з наступним затвердженням цих рішень верховною радою україни)$", ("21", "з наступним затвердженням цих рішень верховною радою україни"), (21,)),
+    (1309, "approvalPoint", r"^(31) затвердження протягом (двох) днів з моменту звернення президента україни указів про введення воєнного чи надзвичайного стану .* про загальну або часткову мобілізацію", ("31", "двох"), (31, 2)),
 ]
 # (name, wording on the softened line, the lines that must have it and no other)
 GUARDS = [
     ("threeQuarters", r"трьома четвертими", [1981]),
     ("halfOrMore", r"не менш як половиною", [2572]),
+    ("bankHead", r"голови національного банку україни", [1264]),
+    ("electionCommission", r"центральної виборчої комісії", [1273]),
+    ("laterApproval", r"з наступним затвердженням", [1848]),
 ]
 
-EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 24}
+EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 31}
 EXPECTED_TALLIES = {'byKind': {'article': 11, 'bareArticle': 18, 'part': 1},
  'notInForce': [],
  'anchorMissing': [],
@@ -197,6 +207,17 @@ EXTRA_LEAN = [
     "the special one, and the general rule of article 91 asks for a majority. The two differ by 76 votes. -/",
     "theorem special_commission_has_no_share_of_its_own :",
     "    impeachmentCommission = [111] ∧ atLeast 1 3 seats + 76 = majority seats := by",
+    "  decide",
+    "",
+    "/-- Article 85 approves within two days the decrees on martial law, emergency and",
+    "mobilisation; of the two points of article 106 that take those decisions, only point 21 says",
+    "«with later approval by the Verkhovna Rada». The words stand on one line of the text. -/",
+    "theorem later_approval_is_said_once : mobilisationPoint = [20] ∧ emergencyPoint = [21] ∧ approvalPoint = [31, 2] := by",
+    "  decide",
+    "",
+    "/-- Points 18 and 21 of article 85 speak of a submission by the President; the head of the",
+    "National Bank and the Central Election Commission are named on those lines only. -/",
+    "theorem submissions_named_in_article_85_only : bankHeadPoint = [18] ∧ electionCommissionPoint = [21] := by",
     "  decide",
     "",
 ]

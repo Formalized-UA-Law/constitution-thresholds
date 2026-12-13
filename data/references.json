@@ -761,6 +761,81 @@
       "values": [
         111
       ]
+    },
+    {
+      "line": 1264,
+      "name": "bankHeadPoint",
+      "words": [
+        "18"
+      ],
+      "values": [
+        18
+      ]
+    },
+    {
+      "line": 1273,
+      "name": "electionCommissionPoint",
+      "words": [
+        "21"
+      ],
+      "values": [
+        21
+      ]
+    },
+    {
+      "line": 1791,
+      "name": "ministersSubmission",
+      "words": [
+        "10",
+        "призначення"
+      ],
+      "values": [
+        10
+      ]
+    },
+    {
+      "line": 1815,
+      "name": "securityHeadSubmission",
+      "words": [
+        "14",
+        "призначення на посаду та звільнення з посади"
+      ],
+      "values": [
+        14
+      ]
+    },
+    {
+      "line": 1845,
+      "name": "mobilisationPoint",
+      "words": [
+        "20"
+      ],
+      "values": [
+        20
+      ]
+    },
+    {
+      "line": 1848,
+      "name": "emergencyPoint",
+      "words": [
+        "21",
+        "з наступним затвердженням цих рішень верховною радою україни"
+      ],
+      "values": [
+        21
+      ]
+    },
+    {
+      "line": 1309,
+      "name": "approvalPoint",
+      "words": [
+        "31",
+        "двох"
+      ],
+      "values": [
+        31,
+        2
+      ]
     }
   ],
   "guards": [
@@ -775,13 +850,31 @@
       "lines": [
         2572
       ]
+    },
+    {
+      "name": "bankHead",
+      "lines": [
+        1264
+      ]
+    },
+    {
+      "name": "electionCommission",
+      "lines": [
+        1273
+      ]
+    },
+    {
+      "name": "laterApproval",
+      "lines": [
+        1848
+      ]
     }
   ],
   "blocks": [],
   "counts": {
     "reference": 30,
     "selfReference": 0,
-    "pin": 24
+    "pin": 31
   },
   "tallies": {
     "byKind": {

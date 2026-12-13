@@ -102,6 +102,20 @@ def presidentElectionYear : List Nat := [5]
 def inquiryCommissionShare : List Nat := [1, 3]
 /-- Line 1972: спеціальну тимчасову слідчу комісію. -/
 def impeachmentCommission : List Nat := [111]
+/-- Line 1264: 18. -/
+def bankHeadPoint : List Nat := [18]
+/-- Line 1273: 21. -/
+def electionCommissionPoint : List Nat := [21]
+/-- Line 1791: 10 / призначення. -/
+def ministersSubmission : List Nat := [10]
+/-- Line 1815: 14 / призначення на посаду та звільнення з посади. -/
+def securityHeadSubmission : List Nat := [14]
+/-- Line 1845: 20. -/
+def mobilisationPoint : List Nat := [20]
+/-- Line 1848: 21 / з наступним затвердженням цих рішень верховною радою україни. -/
+def emergencyPoint : List Nat := [21]
+/-- Line 1309: 31 / двох. -/
+def approvalPoint : List Nat := [31, 2]
 
 theorem reference_count : references.length = 30 := rfl
 theorem self_reference_count : selfReferences.length = 0 := rfl
@@ -220,6 +234,17 @@ theorem election_falls_before_the_term_ends :
 the special one, and the general rule of article 91 asks for a majority. The two differ by 76 votes. -/
 theorem special_commission_has_no_share_of_its_own :
     impeachmentCommission = [111] ∧ atLeast 1 3 seats + 76 = majority seats := by
+  decide
+
+/-- Article 85 approves within two days the decrees on martial law, emergency and
+mobilisation; of the two points of article 106 that take those decisions, only point 21 says
+«with later approval by the Verkhovna Rada». The words stand on one line of the text. -/
+theorem later_approval_is_said_once : mobilisationPoint = [20] ∧ emergencyPoint = [21] ∧ approvalPoint = [31, 2] := by
+  decide
+
+/-- Points 18 and 21 of article 85 speak of a submission by the President; the head of the
+National Bank and the Central Election Commission are named on those lines only. -/
+theorem submissions_named_in_article_85_only : bankHeadPoint = [18] ∧ electionCommissionPoint = [21] := by
   decide
 
 end ConstitutionThresholds.Generated
