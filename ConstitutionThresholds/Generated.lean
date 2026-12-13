@@ -116,6 +116,22 @@ def mobilisationPoint : List Nat := [20]
 def emergencyPoint : List Nat := [21]
 /-- Line 1309: 31 / двох. -/
 def approvalPoint : List Nat := [31, 2]
+/-- Line 1519: 21 / організація і порядок діяльності верховної ради україни. -/
+def lrRadaOrderByLawOnly : List Nat := [92, 21]
+/-- Line 1163: порядок роботи верховної ради україни / регламентом верховної ради україни. -/
+def lrRadaOrderByRegulation : List Nat := [83]
+/-- Line 3050: рік. -/
+def lrRepeatAfterYears : List Nat := [1]
+/-- Line 3037: лише до верховної ради україни наступного скликання. -/
+def lrRepeatOnlyNextConvocation : List Nat := [156]
+/-- Line 2750: районів у містах. -/
+def lrCommunitiesWithProperty : List Nat := [142]
+/-- Line 2689: жителів села чи добровільного об'єднання у сільську громаду жителів кількох сіл селища та міста. -/
+def lrCommunitiesDefined : List Nat := [140]
+/-- Line 1300: призначення позачергових виборів. -/
+def lrExtraElectionsByRada : List Nat := [85, 28]
+/-- Line 2646: призначення виборів депутатів верховної ради автономної республіки крим. -/
+def lrElectionsByCrimea : List Nat := [138, 1]
 
 theorem reference_count : references.length = 30 := rfl
 theorem self_reference_count : selfReferences.length = 0 := rfl
@@ -245,6 +261,12 @@ theorem later_approval_is_said_once : mobilisationPoint = [20] ∧ emergencyPoin
 /-- Points 18 and 21 of article 85 speak of a submission by the President; the head of the
 National Bank and the Central Election Commission are named on those lines only. -/
 theorem submissions_named_in_article_85_only : bankHeadPoint = [18] ∧ electionCommissionPoint = [21] := by
+  decide
+
+/-- Wordings of the linear read of the whole Constitution. -/
+theorem linear_read_wordings :
+    lrRadaOrderByLawOnly = [92, 21] ∧ lrRadaOrderByRegulation = [83] ∧ lrRepeatAfterYears = [1] ∧ lrRepeatOnlyNextConvocation = [156] ∧
+      lrCommunitiesWithProperty = [142] ∧ lrCommunitiesDefined = [140] ∧ lrExtraElectionsByRada = [85, 28] ∧ lrElectionsByCrimea = [138, 1] := by
   decide
 
 end ConstitutionThresholds.Generated
