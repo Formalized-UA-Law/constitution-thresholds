@@ -86,6 +86,10 @@ def courtAppointed : List Nat := [3, 6]
 def referendum : List Nat := [3000000, 2, 3, 100000]
 /-- Line 2553: вінницька волинська дніпропетровська донецька житомирська закарпатська запорізька івано франківська київська кіровоградська луганська львівська миколаївська одеська полтавська рівненська сумська тернопільська харківська херсонська хмельницька черкаська чернівецька чернігівська. -/
 def oblasts : List Nat := [24]
+/-- Line 2327: тридцяти / шістдесяти п'яти. -/
+def judgeAppointmentAges : List Nat := [30, 65]
+/-- Line 2298: шістдесяти п'яти. -/
+def judgeDismissalAge : List Nat := [65]
 
 theorem reference_count : references.length = 30 := rfl
 theorem self_reference_count : selfReferences.length = 0 := rfl
@@ -185,6 +189,12 @@ theorem court_adds_up : courtAppointed.foldl (· * ·) 1 = courtJudges.headD 0 :
 conditions on oblasts ask for is below the three million of the first condition. -/
 theorem referendum_conditions :
     oblasts = [24] ∧ atLeast 2 3 24 = 16 ∧ 16 * 100000 < 3000000 ∧ referendum = [3000000, 2, 3, 100000] := by
+  decide
+
+/-- A person of the oldest age at which a judge may be appointed has already reached the age
+at which the powers of a judge end. -/
+theorem oldest_appointee_has_reached_the_end :
+    judgeAppointmentAges.getLast? = some 65 ∧ judgeDismissalAge = [65] := by
   decide
 
 end ConstitutionThresholds.Generated

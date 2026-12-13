@@ -88,6 +88,8 @@ PINS = [
      ("трьох мільйонів", "двох третинах", "сто тисяч"), (3000000, 2, 3, 100000)),
     (2553, "oblasts", r"^до складу україни входять автономна республіка крим (.*) області міста київ та севастополь$",
      (" ".join(OBLASTS),), (len(OBLASTS),)),
+    (2327, "judgeAppointmentAges", r"^на посаду судді може бути призначений громадянин україни не молодший (\S+) та не старший (\S+ \S+) років", ("тридцяти", "шістдесяти п'яти"), (30, 65)),
+    (2298, "judgeDismissalAge", r"^1 досягнення суддею (\S+ \S+) років$", ("шістдесяти п'яти",), (65,)),
 ]
 # (name, wording on the softened line, the lines that must have it and no other)
 GUARDS = [
@@ -95,7 +97,7 @@ GUARDS = [
     ("halfOrMore", r"не менш як половиною", [2572]),
 ]
 
-EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 16}
+EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 18}
 EXPECTED_TALLIES = {'byKind': {'article': 11, 'bareArticle': 18, 'part': 1},
  'notInForce': [],
  'anchorMissing': [],
@@ -170,6 +172,12 @@ EXTRA_LEAN = [
     "conditions on oblasts ask for is below the three million of the first condition. -/",
     "theorem referendum_conditions :",
     "    oblasts = [24] ∧ atLeast 2 3 24 = 16 ∧ 16 * 100000 < 3000000 ∧ referendum = [3000000, 2, 3, 100000] := by",
+    "  decide",
+    "",
+    "/-- A person of the oldest age at which a judge may be appointed has already reached the age",
+    "at which the powers of a judge end. -/",
+    "theorem oldest_appointee_has_reached_the_end :",
+    "    judgeAppointmentAges.getLast? = some 65 ∧ judgeDismissalAge = [65] := by",
     "  decide",
     "",
 ]

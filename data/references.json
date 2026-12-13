@@ -678,6 +678,28 @@
       "values": [
         24
       ]
+    },
+    {
+      "line": 2327,
+      "name": "judgeAppointmentAges",
+      "words": [
+        "тридцяти",
+        "шістдесяти п'яти"
+      ],
+      "values": [
+        30,
+        65
+      ]
+    },
+    {
+      "line": 2298,
+      "name": "judgeDismissalAge",
+      "words": [
+        "шістдесяти п'яти"
+      ],
+      "values": [
+        65
+      ]
     }
   ],
   "guards": [
@@ -698,7 +720,7 @@
   "counts": {
     "reference": 30,
     "selfReference": 0,
-    "pin": 16
+    "pin": 18
   },
   "tallies": {
     "byKind": {
