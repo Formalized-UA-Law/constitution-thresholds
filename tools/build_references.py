@@ -90,6 +90,10 @@ PINS = [
      (" ".join(OBLASTS),), (len(OBLASTS),)),
     (2327, "judgeAppointmentAges", r"^на посаду судді може бути призначений громадянин україни не молодший (\S+) та не старший (\S+ \S+) років", ("тридцяти", "шістдесяти п'яти"), (30, 65)),
     (2298, "judgeDismissalAge", r"^1 досягнення суддею (\S+ \S+) років$", ("шістдесяти п'яти",), (65,)),
+    (1022, "radaTermYears", r"^строк повноважень верховної ради україни становить (\S+) років$", ("п'ять",), (5,)),
+    (1030, "radaElectionYear", r"^чергові вибори до верховної ради україни відбуваються в останню неділю жовтня (\S+) року повноважень верховної ради україни$", ("п'ятого",), (5,)),
+    (1688, "presidentTermYears", r"шляхом таємного голосування строком на (\S+) років$", ("п'ять",), (5,)),
+    (1706, "presidentElectionYear", r"^чергові вибори президента україни проводяться в останню неділю березня (\S+) року повноважень президента україни", ("п'ятого",), (5,)),
 ]
 # (name, wording on the softened line, the lines that must have it and no other)
 GUARDS = [
@@ -97,7 +101,7 @@ GUARDS = [
     ("halfOrMore", r"не менш як половиною", [2572]),
 ]
 
-EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 18}
+EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 22}
 EXPECTED_TALLIES = {'byKind': {'article': 11, 'bareArticle': 18, 'part': 1},
  'notInForce': [],
  'anchorMissing': [],
@@ -178,6 +182,13 @@ EXTRA_LEAN = [
     "at which the powers of a judge end. -/",
     "theorem oldest_appointee_has_reached_the_end :",
     "    judgeAppointmentAges.getLast? = some 65 ∧ judgeDismissalAge = [65] := by",
+    "  decide",
+    "",
+    "/-- The term is five years and the regular election falls within the fifth year: fewer than",
+    "five full years have passed on the day of the election. -/",
+    "theorem election_falls_before_the_term_ends :",
+    "    radaElectionYear.all (fun y => radaTermYears.all (fun t => decide (y - 1 < t))) = true ∧",
+    "      presidentElectionYear.all (fun y => presidentTermYears.all (fun t => decide (y - 1 < t))) = true := by",
     "  decide",
     "",
 ]

@@ -700,6 +700,46 @@
       "values": [
         65
       ]
+    },
+    {
+      "line": 1022,
+      "name": "radaTermYears",
+      "words": [
+        "п'ять"
+      ],
+      "values": [
+        5
+      ]
+    },
+    {
+      "line": 1030,
+      "name": "radaElectionYear",
+      "words": [
+        "п'ятого"
+      ],
+      "values": [
+        5
+      ]
+    },
+    {
+      "line": 1688,
+      "name": "presidentTermYears",
+      "words": [
+        "п'ять"
+      ],
+      "values": [
+        5
+      ]
+    },
+    {
+      "line": 1706,
+      "name": "presidentElectionYear",
+      "words": [
+        "п'ятого"
+      ],
+      "values": [
+        5
+      ]
     }
   ],
   "guards": [
@@ -720,7 +760,7 @@
   "counts": {
     "reference": 30,
     "selfReference": 0,
-    "pin": 18
+    "pin": 22
   },
   "tallies": {
     "byKind": {

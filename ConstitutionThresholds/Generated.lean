@@ -90,6 +90,14 @@ def oblasts : List Nat := [24]
 def judgeAppointmentAges : List Nat := [30, 65]
 /-- Line 2298: шістдесяти п'яти. -/
 def judgeDismissalAge : List Nat := [65]
+/-- Line 1022: п'ять. -/
+def radaTermYears : List Nat := [5]
+/-- Line 1030: п'ятого. -/
+def radaElectionYear : List Nat := [5]
+/-- Line 1688: п'ять. -/
+def presidentTermYears : List Nat := [5]
+/-- Line 1706: п'ятого. -/
+def presidentElectionYear : List Nat := [5]
 
 theorem reference_count : references.length = 30 := rfl
 theorem self_reference_count : selfReferences.length = 0 := rfl
@@ -195,6 +203,13 @@ theorem referendum_conditions :
 at which the powers of a judge end. -/
 theorem oldest_appointee_has_reached_the_end :
     judgeAppointmentAges.getLast? = some 65 ∧ judgeDismissalAge = [65] := by
+  decide
+
+/-- The term is five years and the regular election falls within the fifth year: fewer than
+five full years have passed on the day of the election. -/
+theorem election_falls_before_the_term_ends :
+    radaElectionYear.all (fun y => radaTermYears.all (fun t => decide (y - 1 < t))) = true ∧
+      presidentElectionYear.all (fun y => presidentTermYears.all (fun t => decide (y - 1 < t))) = true := by
   decide
 
 end ConstitutionThresholds.Generated
