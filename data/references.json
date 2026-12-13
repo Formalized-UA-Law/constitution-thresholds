@@ -836,6 +836,91 @@
         31,
         2
       ]
+    },
+    {
+      "line": 1519,
+      "name": "lrRadaOrderByLawOnly",
+      "words": [
+        "21",
+        "організація і порядок діяльності верховної ради україни"
+      ],
+      "values": [
+        92,
+        21
+      ]
+    },
+    {
+      "line": 1163,
+      "name": "lrRadaOrderByRegulation",
+      "words": [
+        "порядок роботи верховної ради україни",
+        "регламентом верховної ради україни"
+      ],
+      "values": [
+        83
+      ]
+    },
+    {
+      "line": 3050,
+      "name": "lrRepeatAfterYears",
+      "words": [
+        "рік"
+      ],
+      "values": [
+        1
+      ]
+    },
+    {
+      "line": 3037,
+      "name": "lrRepeatOnlyNextConvocation",
+      "words": [
+        "лише до верховної ради україни наступного скликання"
+      ],
+      "values": [
+        156
+      ]
+    },
+    {
+      "line": 2750,
+      "name": "lrCommunitiesWithProperty",
+      "words": [
+        "районів у містах"
+      ],
+      "values": [
+        142
+      ]
+    },
+    {
+      "line": 2689,
+      "name": "lrCommunitiesDefined",
+      "words": [
+        "жителів села чи добровільного об'єднання у сільську громаду жителів кількох сіл селища та міста"
+      ],
+      "values": [
+        140
+      ]
+    },
+    {
+      "line": 1300,
+      "name": "lrExtraElectionsByRada",
+      "words": [
+        "призначення позачергових виборів"
+      ],
+      "values": [
+        85,
+        28
+      ]
+    },
+    {
+      "line": 2646,
+      "name": "lrElectionsByCrimea",
+      "words": [
+        "призначення виборів депутатів верховної ради автономної республіки крим"
+      ],
+      "values": [
+        138,
+        1
+      ]
     }
   ],
   "guards": [
@@ -874,7 +959,7 @@
   "counts": {
     "reference": 30,
     "selfReference": 0,
-    "pin": 31
+    "pin": 39
   },
   "tallies": {
     "byKind": {

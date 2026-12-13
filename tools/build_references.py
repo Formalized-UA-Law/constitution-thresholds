@@ -103,6 +103,14 @@ PINS = [
     (1845, "mobilisationPoint", r"^(20) приймає відповідно до закону рішення про загальну або часткову мобілізацію та введення воєнного стану", ("20",), (20,)),
     (1848, "emergencyPoint", r"^(21) приймає у разі необхідності рішення про введення в україні або в окремих її місцевостях надзвичайного стану .* (з наступним затвердженням цих рішень верховною радою україни)$", ("21", "з наступним затвердженням цих рішень верховною радою україни"), (21,)),
     (1309, "approvalPoint", r"^(31) затвердження протягом (двох) днів з моменту звернення президента україни указів про введення воєнного чи надзвичайного стану .* про загальну або часткову мобілізацію", ("31", "двох"), (31, 2)),
+    (1519, "lrRadaOrderByLawOnly", r"^(21) (організація і порядок діяльності верховної ради україни)", ("21", "організація і порядок діяльності верховної ради україни"), (92, 21)),
+    (1163, "lrRadaOrderByRegulation", r"^(порядок роботи верховної ради україни) встановлюється конституцією україни та (регламентом верховної ради україни)$", ("порядок роботи верховної ради україни", "регламентом верховної ради україни"), (83,)),
+    (3050, "lrRepeatAfterYears", r"може бути поданий до верховної ради україни не раніше ніж через (рік) з дня прийняття рішення", ("рік",), (1,)),
+    (3037, "lrRepeatOnlyNextConvocation", r"можливе (лише до верховної ради україни наступного скликання)$", ("лише до верховної ради україни наступного скликання",), (156,)),
+    (2750, "lrCommunitiesWithProperty", r"територіальних громад сіл селищ міст (районів у містах)", ("районів у містах",), (142,)),
+    (2689, "lrCommunitiesDefined", r"^місцеве самоврядування є правом територіальної громади (жителів села чи добровільного об.?єднання у сільську громаду жителів кількох сіл селища та міста)", ("жителів села чи добровільного об'єднання у сільську громаду жителів кількох сіл селища та міста",), (140,)),
+    (1300, "lrExtraElectionsByRada", r"^28 дострокове припинення повноважень верховної ради автономної республіки крим .* (призначення позачергових виборів)", ("призначення позачергових виборів",), (85, 28)),
+    (2646, "lrElectionsByCrimea", r"^1 (призначення виборів депутатів верховної ради автономної республіки крим)", ("призначення виборів депутатів верховної ради автономної республіки крим",), (138, 1)),
 ]
 # (name, wording on the softened line, the lines that must have it and no other)
 GUARDS = [
@@ -113,7 +121,7 @@ GUARDS = [
     ("laterApproval", r"з наступним затвердженням", [1848]),
 ]
 
-EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 31}
+EXPECTED_COUNTS = {'reference': 30, 'selfReference': 0, 'pin': 39}
 EXPECTED_TALLIES = {'byKind': {'article': 11, 'bareArticle': 18, 'part': 1},
  'notInForce': [],
  'anchorMissing': [],
@@ -218,6 +226,12 @@ EXTRA_LEAN = [
     "/-- Points 18 and 21 of article 85 speak of a submission by the President; the head of the",
     "National Bank and the Central Election Commission are named on those lines only. -/",
     "theorem submissions_named_in_article_85_only : bankHeadPoint = [18] ∧ electionCommissionPoint = [21] := by",
+    "  decide",
+    "",
+    "/-- Wordings of the linear read of the whole Constitution. -/",
+    "theorem linear_read_wordings :",
+    "    lrRadaOrderByLawOnly = [92, 21] ∧ lrRadaOrderByRegulation = [83] ∧ lrRepeatAfterYears = [1] ∧ lrRepeatOnlyNextConvocation = [156] ∧",
+    "      lrCommunitiesWithProperty = [142] ∧ lrCommunitiesDefined = [140] ∧ lrExtraElectionsByRada = [85, 28] ∧ lrElectionsByCrimea = [138, 1] := by",
     "  decide",
     "",
 ]
